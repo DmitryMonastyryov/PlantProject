@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="Style.css" />
+    <title>Растения - Питомник зелёных растений</title>
+</head>
+<body>
+    <div class="grid-container">
+        <header class="header">
+            <div class="logo">
+                <a href="index.html"><img src="logo.png" alt="Logotype" /></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="plants.html" class="active">Растения</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="care.html">Уход</a></li>
+                    <li><a href="about.html">О питомнике</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="Поиск растений" />
+                <button class="searchBtn"></button>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Каталог растений</h1>
+                <p>Более 500 видов комнатных и садовых растений для вашего дома и сада</p>
+                <div class="hero-buttons">
+                    <a href="#categories" class="inCatalogBtn">Смотреть каталог</a>
+                    <a href="#" class="consultBtn">Подобрать растение</a>
+                </div>
+            </div>
+            <div class="hero-features">
+                <div class="feature">
+                    <img src="naturalPlants.png" alt="Natural Plants" />
+                    <p>Все растения с гарантией качества</p>
+                </div>
+                <div class="feature">
+                    <img src="expertCare.png" alt="Expert Care" />
+                    <p>Консультация по уходу при покупке</p>
+                </div>
+                <div class="feature">
+                    <img src="freeDelivery.png" alt="Free Delivery" />
+                    <p>Доставка по всему городу</p>
+                </div>
+            </div>
+        </section>
+
+        <main class="main-content">
+            <section id="categories" class="plant-categories">
+                <h2 class="section-title">Все категории</h2>
+                <div class="categories-grid">
+                    <div class="category">
+                        <img src="IndoorPlants.jpg" alt="Комнатные растения" />
+                        <h3>Комнатные растения</h3>
+                        <p>Фикусы, пальмы, монстеры и другие</p>
+                        <a href="#" class="inCatalogBtn" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">Смотреть 120 видов</a>
+                    </div>
+                    <div class="category">
+                        <img src="SucculentsAndZCacti.jpg" alt="Суккуленты" />
+                        <h3>Суккуленты и кактусы</h3>
+                        <p>Более 80 видов неприхотливых растений</p>
+                        <a href="#" class="inCatalogBtn" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">Смотреть 85 видов</a>
+                    </div>
+                    <div class="category">
+                        <img src="GardenPlants.jpg" alt="Садовые растения" />
+                        <h3>Садовые растения</h3>
+                        <p>Кустарники, цветы, хвойные растения</p>
+                        <a href="#" class="inCatalogBtn" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">Смотреть 200 видов</a>
+                    </div>
+                    <div class="category-wide">
+                        <img src="SeedlingsAndSeeds.jpg" alt="Рассада" />
+                        <h3>Рассада и семена</h3>
+                        <p>Свежая рассада овощей и цветов, качественные семена</p>
+                        <a href="#" class="inCatalogBtn" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem;">Смотреть 150 позиций</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="services">
+                <h2 class="section-title">Популярные растения</h2>
+                <div class="services-grid">
+                    <div class="service">
+                        <img src="monstera.png" alt="Монстера" />
+                        <h3>Монстера</h3>
+                        <p>Крупное тропическое растение для просторных помещений</p>
+                        <p style="color: var(--primary-color); font-weight: 600; margin-top: 1rem;">от 1200₽</p>
+                    </div>
+                    <div class="service">
+                        <img src="orchid.png" alt="Орхидея" />
+                        <h3>Орхидея Фаленопсис</h3>
+                        <p>Нежные цветы, цветущие несколько раз в год</p>
+                        <p style="color: var(--primary-color); font-weight: 600; margin-top: 1rem;">от 890₽</p>
+                    </div>
+                    <div class="service">
+                        <img src="pelargoniums.png" alt="Пеларгония" />
+                        <h3>Пеларгония</h3>
+                        <p>Яркие цветы и приятный аромат для дома и сада</p>
+                        <p style="color: var(--primary-color); font-weight: 600; margin-top: 1rem;">от 400₽</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="plant-categories">
+                <h2 class="section-title">Специальные предложения</h2>
+                <div class="categories-grid">
+                    <div class="category" style="background: var(--additional-color);">
+                        <h3 style="color: var(--dark-color);">Растения для начинающих</h3>
+                        <p>Неприхотливые виды, идеальные для новичков</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Сансевиерия</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Замиокулькас</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Эпипремнум</li>
+                        </ul>
+                    </div>
+                    <div class="category" style="background: var(--additional-color);">
+                        <h3 style="color: var(--dark-color);">Растения для офиса</h3>
+                        <p>Устойчивые к недостатку света растения</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Спатифиллум</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Драцена</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Хлорофитум</li>
+                        </ul>
+                    </div>
+                    <div class="category" style="background: var(--additional-color);">
+                        <h3 style="color: var(--dark-color);">Цветущие растения</h3>
+                        <p>Яркие акценты для вашего интерьера</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Антуриум</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Бегония</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Гибискус</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3>Фильтр растений</h3>
+                <form class="quick-order-form">
+                    <select>
+                        <option>Тип растения</option>
+                        <option>Комнатное</option>
+                        <option>Садовое</option>
+                        <option>Суккулент</option>
+                    </select>
+                    <select>
+                        <option>Освещение</option>
+                        <option>Теневыносливое</option>
+                        <option>Светолюбивое</option>
+                        <option>Полутень</option>
+                    </select>
+                    <select>
+                        <option>Сложность ухода</option>
+                        <option>Для начинающих</option>
+                        <option>Средняя сложность</option>
+                        <option>Для опытных</option>
+                    </select>
+                    <button type="submit">Применить фильтры</button>
+                </form>
+            </div>
+            <div class="sidebar-widget">
+                <h3>Новинки</h3>
+                <div class="popular-plants">
+                    <div class="popular-plant">
+                        <img src="KalateyVarshevich.jpg" alt="Новинка 1" />
+                        <p class="plant-name">Калатея Варшевича</p>
+                        <p class="plant-price">1500₽</p>
+                    </div>
+                    <div class="popular-plant">
+                        <img src="FicusLirata.jpg" alt="Новинка 2" />
+                        <p class="plant-name">Фикус Лирата</p>
+                        <p class="plant-price">2200₽</p>
+                    </div>
+                    <div class="popular-plant">
+                        <img src="aloeBlack.jpg" alt="Новинка 3" />
+                        <p class="plant-name">Алоэ черное</p>
+                        <p class="plant-price">750₽</p>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-widget">
+                <h3>Консультация</h3>
+                <div class="widget-card">
+                    <h4>Нужна помощь?</h4>
+                    <p>Наши специалисты помогут подобрать растения именно для ваших условий</p>
+                    <a href="#" class="inCatalogBtn" style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.9rem; display: block; text-align: center;">Заказать консультацию</a>
+                </div>
+            </div>
+        </aside>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Питомник</h4>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="plants.html">Каталог</a></li>
+                        <li><a href="#">Услуги</a></li>
+                        <li><a href="care.html">Советы по уходу</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Возврат</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Контакты</h4>
+                    <p>+7 (800)000 00-00</p>
+                    <p>info@info.ru</p>
+                    <p>г. Барнаул, ул. Зелённая Роща, 10</p>
+                    <p>Ежедневно 9:00-21:00</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

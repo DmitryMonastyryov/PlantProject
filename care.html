@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="Style.css" />
+    <title>Уход за растениями - Питомник зелёных растений</title>
+</head>
+<body>
+    <div class="grid-container">
+        <header class="header">
+            <div class="logo">
+                <a href="index.html"><img src="logo.png" alt="Logotype" /></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="plants.html">Растения</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="care.html" class="active">Уход</a></li>
+                    <li><a href="about.html">О питомнике</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="Поиск советов по уходу" />
+                <button class="searchBtn"></button>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Энциклопедия ухода за растениями</h1>
+                <p>Профессиональные советы и рекомендации по уходу за комнатными и садовыми растениями</p>
+                <div class="hero-buttons">
+                    <a href="#guides" class="inCatalogBtn">Читать руководства</a>
+                    <a href="#" class="consultBtn">Задать вопрос</a>
+                </div>
+            </div>
+            <div class="hero-features">
+                <div class="feature">
+                    <img src="naturalPlants.png" alt="Natural Plants" />
+                    <p>Проверенные рекомендации</p>
+                </div>
+                <div class="feature">
+                    <img src="freeDelivery.png" alt="Free Delivery" />
+                    <p>Секреты полива и подкормки</p>
+                </div>
+                <div class="feature">
+                    <img src="expertCare.png" alt="Expert Care" />
+                    <p>Решение проблем с растениями</p>
+                </div>
+            </div>
+        </section>
+
+        <main class="main-content">
+            <section id="guides" class="plant-categories">
+                <h2 class="section-title">Руководства по уходу</h2>
+                <div class="categories-grid">
+                    <div class="category">
+                        <h3>Полив растений</h3>
+                        <p>Как правильно поливать разные виды растений</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Частота полива</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Качество воды</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Признаки перелива</li>
+                        </ul>
+                    </div>
+                    <div class="category">
+                        <h3>Освещение</h3>
+                        <p>Требования к свету для разных растений</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Светолюбивые растения</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Теневыносливые виды</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Искусственное освещение</li>
+                        </ul>
+                    </div>
+                    <div class="category">
+                        <h3>Удобрения</h3>
+                        <p>Подкормка растений в разные сезоны</p>
+                        <ul style="margin-top: 1rem; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Органические удобрения</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Минеральные комплексы</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Сезонная подкормка</li>
+                        </ul>
+                    </div>
+                    <div class="category-wide">
+                        <h3>Решение проблем</h3>
+                        <p>Диагностика и лечение болезней растений</p>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1rem;">
+                            <div>
+                                <h4 style="color: var(--dark-color); margin-bottom: 0.5rem;">Распространённые проблемы:</h4>
+                                <ul style="padding-left: 1rem;">
+                                    <li style="list-style: disc; margin-bottom: 0.5rem;">Желтеющие листья</li>
+                                    <li style="list-style: disc; margin-bottom: 0.5rem;">Сухие кончики</li>
+                                    <li style="list-style: disc; margin-bottom: 0.5rem;">Опадание листьев</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 style="color: var(--dark-color); margin-bottom: 0.5rem;">Вредители:</h4>
+                                <ul style="padding-left: 1rem;">
+                                    <li style="list-style: disc; margin-bottom: 0.5rem;">Паутинный клещ</li>
+                                    <li style="list-style: disc; margin-bottom: 0.5rem;">Щитовка</li>
+                                    <li style="list-style: disc; margin-bottom: 0.5rem;">Тля</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="services">
+                <h2 class="section-title">Сезонный уход</h2>
+                <div class="services-grid">
+                    <div class="service">
+                        <h3>Весна</h3>
+                        <p>Активный рост, пересадка, начало подкормок</p>
+                        <ul style="margin-top: 1rem; text-align: left; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Пересадка растений</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Обрезка и формирование</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Начало вегетации</li>
+                        </ul>
+                    </div>
+                    <div class="service">
+                        <h3>Лето</h3>
+                        <p>Регулярный полив, защита от солнца, подкормки</p>
+                        <ul style="margin-top: 1rem; text-align: left; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Интенсивный полив</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Защита от перегрева</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Борьба с вредителями</li>
+                        </ul>
+                    </div>
+                    <div class="service">
+                        <h3>Зима</h3>
+                        <p>Период покоя, минимальный полив, защита от холода</p>
+                        <ul style="margin-top: 1rem; text-align: left; padding-left: 1rem;">
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Сокращение полива</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Защита от сквозняков</li>
+                            <li style="list-style: disc; margin-bottom: 0.5rem;">Искусственное освещение</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="plant-categories">
+                <h2 class="section-title">Видео-уроки</h2>
+                <div class="categories-grid">
+                    <div class="category">
+                        <div style="background: var(--light-color); padding: 2rem; border-radius: 10px; text-align: center;">
+                            <h3>Пересадка растений</h3>
+                            <p style="margin: 1rem 0;">Пошаговое руководство</p>
+                            <a href="#" class="inCatalogBtn" style="padding: 0.5rem 1rem;">Смотреть видео</a>
+                        </div>
+                    </div>
+                    <div class="category">
+                        <div style="background: var(--light-color); padding: 2rem; border-radius: 10px; text-align: center;">
+                            <h3>Обрезка и формирование</h3>
+                            <p style="margin: 1rem 0;">Техники обрезки</p>
+                            <a href="#" class="inCatalogBtn" style="padding: 0.5rem 1rem;">Смотреть видео</a>
+                        </div>
+                    </div>
+                    <div class="category">
+                        <div style="background: var(--light-color); padding: 2rem; border-radius: 10px; text-align: center;">
+                            <h3>Размножение растений</h3>
+                            <p style="margin: 1rem 0;">Черенкование и деление</p>
+                            <a href="#" class="inCatalogBtn" style="padding: 0.5rem 1rem;">Смотреть видео</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3>Задать вопрос эксперту</h3>
+                <form class="quick-order-form">
+                    <input type="text" placeholder="Ваше имя" />
+                    <input type="email" placeholder="Ваш email" />
+                    <textarea placeholder="Ваш вопрос о растении..." rows="4" style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; background: white; font-family: inherit;"></textarea>
+                    <button type="submit">Отправить вопрос</button>
+                </form>
+            </div>
+            <div class="sidebar-widget">
+                <h3>Популярные вопросы</h3>
+                <div class="widget-card">
+                    <h4>Как часто поливать орхидею?</h4>
+                    <p>Орхидеи поливают методом погружения 1 раз в 7-10 дней</p>
+                </div>
+                <div class="widget-card">
+                    <h4>Почему желтеют листья?</h4>
+                    <p>Причины: перелив, недостаток света или питательных веществ</p>
+                </div>
+                <div class="widget-card">
+                    <h4>Как выбрать горшок?</h4>
+                    <p>Размер горшка должен быть на 2-3 см больше корневой системы</p>
+                </div>
+            </div>
+            <div class="sidebar-widget">
+                <h3>Инструменты для ухода</h3>
+                <div class="popular-plants">
+                    <div class="popular-plant">
+                        <img src="wateringcan.jpg" alt="Лейка" />
+                        <p class="plant-name">Лейка с длинным носиком</p>
+                        <p class="plant-price">450₽</p>
+                    </div>
+                    <div class="popular-plant">
+                        <img src="pruningshears.jpg" alt="Секатор" />
+                        <p class="plant-name">Садовый секатор</p>
+                        <p class="plant-price">890₽</p>
+                    </div>
+                    <div class="popular-plant">
+                        <img src="fertilizers.jpg" alt="Удобрения" />
+                        <p class="plant-name">Набор удобрений</p>
+                        <p class="plant-price">650₽</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Питомник</h4>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="plants.html">Каталог</a></li>
+                        <li><a href="#">Услуги</a></li>
+                        <li><a href="care.html">Советы по уходу</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Возврат</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Контакты</h4>
+                    <p>+7 (800)000 00-00</p>
+                    <p>info@info.ru</p>
+                    <p>г. Барнаул, ул. Зелённая Роща, 10</p>
+                    <p>Ежедневно 9:00-21:00</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

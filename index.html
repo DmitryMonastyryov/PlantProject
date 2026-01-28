@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=-device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="Style.css" />
+    <title>DevOps</title>
+</head>
+<body>
+    <div class="grid-container">
+        <header class="header">
+            <div class="logo">
+                <a href="index.html"><img src="logo.png" alt="Logotype" /></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="plants.html">Растения</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="care.html">Уход</a></li>
+                    <li><a href="about.html">О питомнике</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" placeholder="Поиск растений" />
+                <button class="searchBtn"></button>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Создайте свой зелённый оазис</h1>
+                <p>Широкий ассортимент комнатных и садовых растений для вашего дома и сада</p>
+                <div class="hero-buttons">
+                    <a href="#" class="inCatalogBtn">Перейти в каталог</a>
+                    <a href="#" class="consultBtn">Бесплатная консультация</a>
+                </div>
+            </div>
+            <div class="hero-features">
+                <div class="feature">
+                    <img src="naturalPlants.png" alt="Natural Plants" />
+                    <p>100% натуральные растения</p>
+                </div>
+                <div class="feature">
+                    <img src="freeDelivery.png" alt="Free Delivery" />
+                    <p>Бесплатная доставка</p>
+                </div>
+                <div class="feature">
+                    <img src="expertCare.png" alt="Expert Care" />
+                    <p>Экспертный уход</p>
+                </div>
+            </div>
+        </section>
+
+        <main class="main-content">
+            <section class="plant-categories">
+                <h2 class="section-title">Категории растений</h2>
+                <div class="categories-grid">
+                    <div class="category">
+                        <img src="IndoorPlants.jpg" alt="Indoor Plants" />
+                        <h3>Комнатные растения</h3>
+                        <p>Живая гармония для вашего интерьера</p>
+                    </div>
+                    <div class="category">
+                        <img src="SucculentsAndZCacti.jpg" alt="Succulents and Cacti" />
+                        <h3>Суккуленты и кактусы</h3>
+                        <p>Минимальный уход - максимальный эффект</p>
+                    </div>
+                    <div class="category">
+                        <img src="GardenPlants.jpg" alt="Garden Plants" />
+                        <h3>Садовые растения</h3>
+                        <p>Создайте райский уголок в вашем саду</p>
+                    </div>
+                    <div class="category-wide">
+                        <img src="SeedlingsAndSeeds.jpg" alt="Seedlings and Seeds" />
+                        <h3>Рассада и семена</h3>
+                        <p>Первый шаг к богатому урожаю</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="services">
+                <h2 class="section-title">Наши услуги</h2>
+                <div class="services-grid">
+                    <div class="service">
+                        <img src="interiorLandscaping.jpg" alt="Interior Landscaping" />
+                        <h3>Озеленение интерьеров</h3>
+                        <p>Профессиональный подбор и расстановка растений для офисов и домов</p>
+                    </div>
+                    <div class="service">
+                        <img src="specialistVisit.jpg" alt="Visit of Specialist" />
+                        <h3>Выезд специалиста</h3>
+                        <p>Консультация и помощь по уходу за растениями на месте</p>
+                    </div>
+                    <div class="service">
+                        <img src="irrigationSystems.jpg" alt="Irrigation Systems" />
+                        <h3>Системы полива</h3>
+                        <p>Установка автоматических систем полива для ваших растений</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h3>Сезонные предложения</h3>
+                <div class="widget-card">
+                    <h4>Осенняя распродажа</h4>
+                    <p>Скидка 20% на все комнатные растения</p>
+                    <p class="deadline">до 31 октября</p>
+                </div>
+                <div class="widget-card">
+                    <h4>Бесплатные семена</h4>
+                    <p>При покупке от 2500₽</p>
+                </div>
+            </div>
+            <div class="sidebar-widget">
+                <h3>Быстрый заказ</h3>
+                <form class="quick-order-form">
+                    <select>
+                        <option>Выберите растение</option>
+                        <option>Алоэ Вера - 350₽</option>
+                        <option>Кактус Цереус - 250₽</option>
+                        <option>Сенполия (Фиалка) - 300₽</option>
+                        <option>Пеларгония (Герань) - 200₽</option>
+                        <option>...</option>
+                    </select>
+                    <input type="text" placeholder="Ваш телефон" />
+                    <button type="submit">Заказать</button>
+                </form>
+            </div>
+            <div class="sidebar-widget">
+                <h3>Популярные растения</h3>
+                <div class="popular-plants">
+                    <div class="popular-plant">
+                        <img src="monstera.png" alt="Monstera" />
+                        <p class="plant-name">Монстера</p>
+                        <p class="plant-price">от 1200₽</p>
+                    </div>
+                    <div class="popular-plant">
+                        <img src="pelargoniums.png" alt="Pelargoniums" />
+                        <p class="plant-name">Пеларгонии</p>
+                        <p class="plant-price">от 400₽</p>
+                    </div>
+                    <div class="popular-plant">
+                        <img src="orchid.png" alt="Orchid" />
+                        <p class="plant-name">Орхидея</p>
+                        <p class="plant-price">от 890₽</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Питомник</h4>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Каталог</a></li>
+                        <li><a href="#">Услуги</a></li>
+                        <li><a href="#">Советы по уходу</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Помощь</h4>
+                    <ul>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Возврат</a></li>
+                        <li><a href="#">Вопросы и ответы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 id="cont">Контакты</h4>
+                    <p>+7 (800)000 00-00</p>
+                    <p>info@info.ru</p>
+                    <p>г. Барнаул, ул. Зелённая Роща, 10</p>
+                    <p>Ежедневно 9:00-21:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Зелённый уголок</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
